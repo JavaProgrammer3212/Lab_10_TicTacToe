@@ -23,8 +23,6 @@ public class TicTacToe {
 
         int colMove;
 
-        boolean endGame = false;
-
         do {
 
             clearBoard();
